@@ -90,7 +90,6 @@ and MongoDB.
 * [[tornado-util|https://github.com/hhru/tornado-util]] - helpers functions that emerged from production
 use of Tornado in hh.ru
 * [[tornado-utils|https://github.com/peterbe/tornado-utils]] - A bunch of Tornado specific python utilities originally used on Kwissle.com
-* [[tornado-slacker|https://github.com/kmike/tornado-slacker]] - This package provides an easy API for moving the work out of the tornado process / event loop.
 * [[Tornado Tracing|http://github.com/bdarnell/tornado_tracing]] - Performance tracing library for Tornado
 * [[Tornado Tools|http://truemped.github.com/tornadotools/]] - This is a small library integrating other libraries as well as providing smaller tools for working with Tornado
 * [[Torneira|https://github.com/marcelnicolay/torneira]] - Torneira is a lightweight and rapid web framework build on top of Tornado
