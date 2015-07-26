@@ -42,6 +42,8 @@
 * [[Redis|http://redis.io/]]
   * [[tornado-redis|https://github.com/leporo/tornado-redis]] (fork of [[brukva|https://github.com/evilkost/brukva]])
   * [[tornadis|https://github.com/thefab/tornadis]]
+* Schedule
+  * [[chronos|https://github.com/thomashuang/chronos]]
 * [[Socket.IO|http://socket.io/]]
   * [[tornadio2|https://github.com/MrJoes/tornadio2]]
 * Socks5 Proxy Server
@@ -112,7 +114,6 @@ use of Tornado in hh.ru
 * [[hbase-tornado-demo|https://github.com/hammer/hbase-tornado-demo]] - A demonstration of how to use HBase and Tornado to build a web application.
 * [[Image Resizing Server|https://github.com/noony/ImageResizingServer/]] - This server provides a service to resize and crop images with a simple API GET.
 * [[iPython Notebook|http://ipython.org/ipython-doc/dev/interactive/htmlnotebook.html]] - interactive notebook for running/sharing Python code w/ rich data display (plotting, math symbols, etc)
-* [[Peader|https://github.com/thomashuang/Peader]] - a web rss reader more than demo
 * [[protocolbuf-rpc-server|http://code.google.com/p/protocolbuf-rpc-server/source/browse/#svn%2Ftrunk%2Fprotocolbuf-rpc-serverhttps]] - RPC server using protobuf
 * [[tornado-protobuf-utils|https://github.com/hhru/tornado-protobuf-utils]] - Protobuf over http client
 * [[ragechats|https://github.com/ragechats/ragechats]] - Reddit themed real-time chats using Tornado, WebSockets, and Redis.
