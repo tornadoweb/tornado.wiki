@@ -145,4 +145,4 @@ use of Tornado in hh.ru
 
 ## Tornado Powered Site
 
-* [[Phwa.be| http://phwa.be/]] - Tornado + Rethinkdb + Qooxdoo Powered, Markdown Powered Rich Internet Chat for teams! [[chatroom| http://phwa.be/c/tornado]] for discussion about tornado!
+* [[Phwa.be| http://phwa.be/]] - Tornado + Rethinkdb + Qooxdoo Powered, Markdown Powered Rich Internet Chat for teams! Join our [[chatroom| http://phwa.be/c/tornado]] for discussion about tornado!
