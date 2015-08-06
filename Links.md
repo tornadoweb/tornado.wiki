@@ -127,7 +127,6 @@ use of Tornado in hh.ru
 * [[tornado-couchdb-pubsubhubbub-aggregator|https://github.com/bsstoner/tornado-couchdb-pubsubhubbub-aggregator]] - Simple Tornado app that accepts posts from PubSubHubBub feeds, saves the entries to couchdb and streams them live to the page as they come in.
 * [[torque|https://github.com/thruflo/torque]] - A web hook task queue based on tornado and redis.
 * [[tweetwatcher|https://github.com/joshmarshall/tweetwatcher]] - Tiny Tornado site for monitoring Twitter Streaming API with Websockets / long polling.
-* [[TwitTornado|https://github.com/godavemon/TwitTornado]] - a real-time Twitter Client.
 * [[uploadr|https://github.com/nbarrientos/uploadr]] - Simple file hosting service written on top of Tornado.
 * [[toocool|https://github.com/peterbe/toocool]] - Twitter app http://TooCoolFor.Me (redis, Celery, MongoDB).
 * [[restful-distributed-lock-manager (RDLM)|https://github.com/thefab/restful-distributed-lock-manager]] - A RESTful Distributed Lock Manager
