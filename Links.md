@@ -99,7 +99,6 @@ use of Tornado in hh.ru
 * [[tornado-spdy|https://github.com/alekstorm/tornado/tree/spdy]] - Fork of Tornado providing experimental SPDY v2 support.
 * [[Toro|http://toro.readthedocs.org/]] - Locks and queues for Tornado before 4.2 (beginning in version 4.2, [[Toro's locks and queues are included in Tornado itself|http://www.tornadoweb.org/en/stable/releases/v4.2.0.html#new-modules-tornado-locks-and-tornado-queues]])
 * [[Mojo|https://github.com/lonelycode/Mojo]] - A django-like framework for Tornado, with lightweight ORM and backend support
-* [[YieldPoints|https://yieldpoints.readthedocs.org/]] - Simple extensions to Tornado’s gen module
 * [[tornado-encookie|https://github.com/whardier/tornado-encookie]] - Encrypted cookie support for Tornado (quick session replacement)
 * [[twork|https://github.com/bufferx/twork]] - twork is a Tornado app frameWork
 * [[mownfish|https://https://github.com/Ethan-Zhang/mownfish]] - A productional skeleton for Tornado
