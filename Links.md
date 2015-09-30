@@ -105,6 +105,7 @@ use of Tornado in hh.ru
 * [[Tornado-JSON|https://github.com/hfaran/Tornado-JSON]] - A simple JSON API framework based on Tornado
 * [[Torngas|https://github.com/mqingyn/torngas]] - A Django like framework based on Tornado
 * [[Tokit|https://github.com/manhgd/tokit]] - A library for bootstrap project based on Tornado
+* [[tortik|https://github.com/glibin/tortik]] - A microframework atop of Tornado for easier develop of SOA-based (microservices) applicantions
 
 ## Projects Built on Tornado
 * [[dillinger|https://github.com/ExtensionFM/dillinger]] - Tornado + ZMQ proof of concept.
