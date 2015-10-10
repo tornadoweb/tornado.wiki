@@ -33,6 +33,7 @@
   * [[amysql|https://github.com/abael/amysql]] pure C language, base on Python native socket(support Python async).
   * [[adb|https://github.com/ovidiucp/pymysql-benchmarks]] - 
 [[adisp|https://launchpad.net/adisp]]/[[MySQLdb|http://mysql-python.sourceforge.net/]] based
+  * [[TorMySQL|https://github.com/snower/TorMySQL]] Tornado asynchronous MySQL Driver by PyMySQL
 * [[PostgreSQL|http://www.postgresql.org/]]
   * [[momoko|https://github.com/FSX/momoko]] - [[psycopg|http://initd.org/psycopg/]] wrapper.
   * [[adb|https://github.com/ovidiucp/pymysql-benchmarks]] - [[adisp|https://launchpad.net/adisp]]/[[psycopg|http://initd.org/psycopg/]] based
