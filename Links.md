@@ -29,8 +29,6 @@
   * [[asyncmongo|http://github.com/bitly/asyncmongo]]
   * [[Motor|http://github.com/mongodb/motor/]]
   * [[PyEnty|https://github.com/leodesouza/pyenty/]]
-* [[RethinkDB|https://www.rethinkdb.com/]] 
-  * [[rethinkdb|https://www.rethinkdb.com/docs/async-connections/#python-with-tornado-or-twisted]]
 * [[MySQL|http://www.mysql.com/]]
   * [[amysql|https://github.com/abael/amysql]] pure C language, base on Python native socket(support Python async).
   * [[adb|https://github.com/ovidiucp/pymysql-benchmarks]] - 
@@ -45,6 +43,8 @@
 * [[Redis|http://redis.io/]]
   * [[tornado-redis|https://github.com/leporo/tornado-redis]] (fork of [[brukva|https://github.com/evilkost/brukva]])
   * [[tornadis|https://github.com/thefab/tornadis]]
+* [[RethinkDB|https://www.rethinkdb.com/]] 
+  * [[rethinkdb|https://www.rethinkdb.com/docs/async-connections/#python-with-tornado-or-twisted]]
 * Schedule
   * [[chronos|https://github.com/thomashuang/chronos]]
 * [[Socket.IO|http://socket.io/]]
