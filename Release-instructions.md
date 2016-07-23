@@ -18,3 +18,4 @@
 1. Upload the releases: `twine upload dist/tornado-X.Y.tar.gz; twine upload downloads/tornado-X.Y.*.whl`
 1. If this release creates a new `branchX.Y`, go to `readthedocs.org` and enable builds for that branch.
 1. Announce on `python-tornado` and `python-tornado-announce` mailing lists.
+1. Update the version number on the master branch. In between releases the version number has a `.dev1` suffix (or occasionally `.dev2`, etc, if we want to mark particular milestones in the in-development version): release `4.4.0` is followed by version `4.5.0.dev1`. 
