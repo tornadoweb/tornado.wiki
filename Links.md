@@ -95,6 +95,7 @@ and MongoDB.
 * [[handlerbag|https://github.com/parente/handlerbag]] - A little layer on top of Tornado to manage a bag of dynamic utility handlers
 * [[OpenCoweb|http://github.com/opencoweb/coweb]] - Framework for building cooperative web apps; includes a Tornado coweb server based on the [[cometd|http://cometd.org/]] [[Bayeux|http://cometd.org/documentation/bayeux/spec]] protocol
 * [[pycket|https://github.com/diogobaeder/pycket]] - session library, written for use with Redis or Memcached, and Tornado
+* [[Shelter|https://github.com/seznam/shelter]] - tool for creation new application skeleton, management commands or service processes.
 * [[shrapnel|https://github.com/kurtiss/shrapnel]] -  a set of tools for building webapps on top of Tornado
 * [[Swirl|http://code.naeseth.com/swirl/]] - async decorator (made redundant in Tornado 2.1+ by tornado.gen?)
 * [[Tinman|http://github.com/gmr/tinman]] - support package including an application wrapper/runner and a set of handy decorators
