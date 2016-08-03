@@ -65,6 +65,7 @@
   * [[smtp|https://gist.github.com/1358253]]
 * XML-RPC/JSON-RPC
   * [[tornadorpc|https://github.com/joshmarshall/tornadorpc]]
+  * [[tornado-fastrpc|https://github.com/seznam/tornado-fastrpc]] XML-RPC and FastRPC (see FastRPC [[https://github.com/seznam/fastrpc]]) client
 * [[Server-sent events (EventSource)|http://dev.w3.org/html5/eventsource/]]
   * Python/Tornado's [[event-source-library|https://github.com/guyzmo/event-source-library]]
   * [Tornado-sent events](https://github.com/mivade/tornadose)
