@@ -13,7 +13,7 @@
 1. Tag the release: `git tag -a vX.Y.Z` and paste the release notes into the editor window that pops up.
 1. Build the release tarball: `python setup.py sdist` (The tarball goes in `dist/tornado-X.Y.tar.gz`)
 1. Test the release tarball in an isolated environment: `virtualenv /tmp/test_env; /tmp/test_env/bin/pip install path/to/tornado-X.Y.tar.gz; /tmp/test_env/bin/python -m tornado.test`
-1. Push the tag to github: `git push origin tag vX.Y.Z`. Also push all updated branches.
+1. Push the tag to github: `git push origin vX.Y.Z`. Also push all updated branches.
 1. This triggers a Windows binary build on `appveyor.com`. Download the resulting artifacts (click on the tag build, and for each of the 32- and 64-bit environments click on the artifacts tab and download the `.whl` file). TODO: automate this. Also consider building the source tarball and mac binaries on travis-ci.
 1. Upload the releases: `twine upload dist/tornado-X.Y.tar.gz; twine upload downloads/tornado-X.Y.*.whl`
 1. If this release creates a new `branchX.Y`, go to `readthedocs.org` and enable builds for that branch.
