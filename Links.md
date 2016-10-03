@@ -101,6 +101,7 @@ and MongoDB.
 * [[Swirl|http://code.naeseth.com/swirl/]] - async decorator (made redundant in Tornado 2.1+ by tornado.gen?)
 * [[Tinman|http://github.com/gmr/tinman]] - support package including an application wrapper/runner and a set of handy decorators
 * [[Tornado Add-ons|http://github.com/nod/tornado_addons]] - Small library of useful addons, including a @route decorator.
+* [[tornado-routes|https://github.com/troolee/tornado-routes]] — @route decorator. Supports `include`, `reverse_url` by name and/or handler class name.
 * [[tornado-util|https://github.com/hhru/tornado-util]] - helpers functions that emerged from production
 use of Tornado in hh.ru
 * [[tornado-utils|https://github.com/peterbe/tornado-utils]] - A bunch of Tornado specific python utilities originally used on Kwissle.com
