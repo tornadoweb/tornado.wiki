@@ -158,6 +158,4 @@ use of Tornado in hh.ru
 * [[Cyclone|http://github.com/fiorix/cyclone]] - Tornado ported to the Twisted event loop.
 * [[gtornado|https://github.com/wil/gtornado]] - Monkey-patched module to use gevent.
 
-## Tornado Powered Site
-
-* [[Phwa.be| http://phwa.be/]] - Tornado + Rethinkdb + Qooxdoo Powered, Markdown Powered Rich Internet Chat for teams! Join our [[chatroom| http://phwa.be/c/tornado]] for discussion about tornado!
+## Tornado Powered Sites
