@@ -6,8 +6,6 @@ When [debug mode](http://www.tornadoweb.org/en/stable/overview.html#debug-mode-a
 
 You might want to run your app from a terminal multiplexer like [screen](http://www.gnu.org/software/screen/) or [tmux](https://tmux.github.io/) for more flexibility in leaving things running and tracing fatal errors. 
 
-### Instrumentation
-
 ## Production
 Typically in production, multiple tornado app processes are run (at least one per core) with a frontend proxy.  Tornado developer bdarnell has a [tornado-production-skeleton](https://github.com/bdarnell/tornado-production-skeleton/) illustrating this using [Supervisor](http://supervisord.org/) (process management) and [nginx](http://nginx.org/) (proxying).
 
