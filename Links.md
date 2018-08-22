@@ -90,7 +90,7 @@
 ## Helper Libraries / Frameworks
 * [[AsyncMongo-Sessions|https://github.com/joerussbowman/AsyncMongo-Sessions]] - A sessions library for Tornado using AsyncMongo
 * [[userapp.tornado|https://github.com/userapp-io/userapp-tornado]] - Tornado specific decorators for easy user authentication using [[UserApp|https://www.userapp.io/]].
-* [[dustdevil|https://github.com/inviscid/dustdevil]] - Lightweight session handling class w/ multiple backends
+* [[dustdevil|https://github.com/PlaidCloud/dustdevil]] - Lightweight session handling class w/ multiple backends
 and MongoDB.
 * [[greenado|https://github.com/virtuald/greenado]] - Greenlet-based coroutines for Tornado
 * [[handlerbag|https://github.com/parente/handlerbag]] - A little layer on top of Tornado to manage a bag of dynamic utility handlers
