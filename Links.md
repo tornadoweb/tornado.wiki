@@ -114,7 +114,7 @@ use of Tornado in hh.ru
 * [[Mojo|https://github.com/lonelycode/Mojo]] - A django-like framework for Tornado, with lightweight ORM and backend support
 * [[tornado-encookie|https://github.com/whardier/tornado-encookie]] - Encrypted cookie support for Tornado (quick session replacement)
 * [[twork|https://github.com/bufferx/twork]] - twork is a Tornado app frameWork
-* [[mownfish|https://https://github.com/Ethan-Zhang/mownfish]] - A productional skeleton for Tornado
+* [[mownfish|https://github.com/Ethan-Zhang/mownfish]] - A productional skeleton for Tornado
 * [[Tornado-JSON|https://github.com/hfaran/Tornado-JSON]] - A simple JSON API framework based on Tornado
 * [[Torngas|https://github.com/mqingyn/torngas]] - A Django like framework based on Tornado
 * [[Tokit|https://github.com/manhgd/tokit]] - A library for bootstrap project based on Tornado
