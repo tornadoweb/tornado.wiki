@@ -15,7 +15,7 @@
 * [[CouchDB|http://couchdb.apache.org/]]
   * [[trombi|http://github.com/inoi/trombi]]
   * [[corduroy|http://samizdat.cc/corduroy]]
-  * [[tornado-couchdb|https://bitbucket.org/nephics/tornado-couchdb/overview]] - Blocking and non-blocking (asynchronous) clients to access CouchDB using Tornado's httpclient.
+  * [[tornado-couchdb|https://github.com/nephics/tornado-couchdb]] - Blocking and non-blocking (asynchronous) clients to access CouchDB using Tornado's httpclient.
 * DNS
   * [[tornado-dns|https://github.com/eklitzke/tornado-dns]]
 * [[HBase|http://hbase.apache.org/]]
