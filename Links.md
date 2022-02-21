@@ -121,6 +121,7 @@ use of Tornado in hh.ru
 * [[tortik|https://github.com/glibin/tortik]] - A microframework atop of Tornado for easier develop of SOA-based (microservices) applications
 * [[app-turbo|https://github.com/wecatch/app-turbo]] - A web framework based on Tornado for easier develop, scaling up and maintenance
 * [[Blackgate|https://github.com/soasme/blackgate]] - An API gateway application based on Tornado
+* [[tornado-debugger|https://github.com/bhch/tornado-debugger]] - A developer friendly exception printer and debugger for development mode.
 
 ## Projects Built on Tornado
 * [[dillinger|https://github.com/ExtensionFM/dillinger]] - Tornado + ZMQ proof of concept.
